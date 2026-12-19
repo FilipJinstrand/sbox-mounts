@@ -29,7 +29,7 @@ public sealed class MapAtmosphere : Component
 		var file = SoundFile.Load( $"mount://mw2/sound/ambient/{Recording}.vsnd" );
 		if ( file is { IsError: false } )
 		{
-			ambience = Sound.PlayFile( file, volume: 0.16f, pitch: 1, delay: 0, fadeInTime: 0.65f );
+			ambience = Sound.PlayFile( file, volume: 0.08f, pitch: 1, delay: 0, fadeInTime: 0.65f );
 			if ( ambience != null )
 			{
 				ambience.SpacialBlend = 0;
