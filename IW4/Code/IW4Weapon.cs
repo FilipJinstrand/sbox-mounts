@@ -114,7 +114,7 @@ public sealed class IW4Weapon : BaseCombatWeapon
 			if ( view.IsValid() )
 			{
 				var kick = aim > .5f ? AimKick : HipKick;
-				float Sample( float low, float high ) => low + (high - low) * Random.Shared.NextSingle();
+				static float Sample( float low, float high ) => low + (high - low) * Random.Shared.NextSingle();
 				kickVelocity += new Vector2( -Sample( kick.x, kick.y ), Sample( kick.z, kick.w ) * .45f );
 			}
 		}
